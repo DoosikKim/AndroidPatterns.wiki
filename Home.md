@@ -1,0 +1,1 @@
+http://tosslab.github.io/android/2015/03/10/.androidannotations-%EC%99%80-MVP.html 참조
